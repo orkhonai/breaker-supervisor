@@ -1,0 +1,7 @@
+{
+  "test": "PYTHONPATH=. python3 -m unittest discover -s tests",
+  "merge": "squash",
+  "risk": {
+    "high": ["firmware/**", "breaker/**", "provision/**", "PROTOCOL.md"]
+  }
+}
